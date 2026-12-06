@@ -1,0 +1,6 @@
+newmtl slate
+Kd 1 1 1
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd ../textures/slate.jpg
+

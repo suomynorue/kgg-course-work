@@ -1,0 +1,12 @@
+newmtl rust
+Kd 0.8 0.8 0.8
+Ks 0.08 0.08 0.08
+Ns 8
+map_Kd ../textures/rust.jpg
+
+newmtl green_metal
+Kd 1 1 1
+Ks 0.25 0.25 0.25
+Ns 24
+map_Kd ../textures/green_metal.jpg
+

@@ -1,0 +1,12 @@
+newmtl bark
+Kd 0.85 0.85 0.85
+Ks 0.02 0.02 0.02
+Ns 4
+map_Kd ../textures/bark.jpg
+
+newmtl planks
+Kd 0.85 0.85 0.85
+Ks 0.03 0.03 0.03
+Ns 6
+map_Kd ../textures/planks.jpg
+

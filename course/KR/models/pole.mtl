@@ -1,0 +1,22 @@
+newmtl concrete
+Kd 0.75 0.75 0.75
+Ks 0.03 0.03 0.03
+Ns 6
+map_Kd ../textures/concrete.jpg
+
+newmtl rust
+Kd 0.8 0.8 0.8
+Ks 0.08 0.08 0.08
+Ns 8
+map_Kd ../textures/rust.jpg
+
+newmtl curtain
+Kd 0.62 0.62 0.58
+Ks 0 0 0
+Ns 1
+
+newmtl drone_dark
+Kd 0.07 0.07 0.08
+Ks 0.3 0.3 0.3
+Ns 24
+

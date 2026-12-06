@@ -1,0 +1,6 @@
+newmtl yellow_metal
+Kd 1 0.95 0.75
+Ks 0.25 0.25 0.2
+Ns 24
+map_Kd ../textures/yellow_metal.jpg
+
